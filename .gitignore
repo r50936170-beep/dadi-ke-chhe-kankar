@@ -1,0 +1,11 @@
+.superpowers/
+out/
+**/renders/
+**/data/voice.wav
+**/data/mix.wav
+**/audio/*.mp3
+**/audio/*.wav
+**/audio/extracted/
+*.log
+node_modules/
+__pycache__/
