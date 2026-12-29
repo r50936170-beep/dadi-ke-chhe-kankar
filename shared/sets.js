@@ -71,6 +71,9 @@ export function peepalTree(S, { rainN = 280, lamp = 45 } = {}) {
   const tR = K.tree({ seed: 7, h: 15, spread: 1.1 }); tR.position.set(12.5, 0, -13); S.add(tR);
   // hanging red-stained shrine thread / lantern from branch
   if (lamp) {
+    const pm = K.woodMat('#2c1d13', [1, 2], 7);
+    S.add(K.mesh(new T.CylinderGeometry(0.11, 0.14, 7.6, 8), pm, [-4.05, 3.8, -6.5]));
+    S.add(K.mesh(new T.BoxGeometry(1.0, 0.12, 0.12), pm, [-3.6, 7.52, -6.5]));
     const l = K.lantern(lamp); l.position.set(-3.2, 6.2, -6.5); S.add(l);
   }
   S.add(K.mist(12, 0.9, '#8cb8cc', 0.13));

@@ -21,13 +21,13 @@ export const shots = [
       S.add(put(rohan({ brow: -1.0, open: 1.4, tears: true, mouth: 0.25 }), -3.1, -0.35, 0.6, 0.35, 1.05));
       S.add(put(chhalawaDadi({ open: 1.35, mouth: 0.85, smile: 1.0 }), 2.8, -0.1, -0.4, -0.32, 1.15));
       // Glowing 5 white + 1 blood-red pebbles laid across bottom foreground
-      const mat = pebbleMat(6.8, 2.2);
-      mat.position.set(0, -3.45, 2.0);
-      mat.rotation.x = 0.28;
+      const mat = pebbleMat(7.6, 2.2);
+      mat.position.set(0, -2.55, 2.4);
+      mat.rotation.x = 0.32;
       S.add(mat);
-      const ks = kankarSet({ white: 5, red: 1, missing: 0, spread: 0.95, size: 1.25 });
-      ks.position.set(0, -3.38, 2.0);
-      ks.rotation.x = 0.28;
+      const ks = kankarSet({ white: 5, red: 1, missing: 0, spread: 1.02, size: 1.32 });
+      ks.position.set(0, -2.42, 2.4);
+      ks.rotation.x = 0.32;
       S.add(ks);
     }
   }
