@@ -1,0 +1,186 @@
+{
+ "title": "Dadi Ke Chhe Kankar",
+ "chapter": 4,
+ "chapters": 5,
+ "sub": "Chapter 4 — Chauthi Raat Ka Khel",
+ "lead": 0.35,
+ "outro": 3.4,
+ "music": "dread",
+ "endCard": "*CHAPTER *5\nAakhiri Kankar",
+ "endDelay": 0.6,
+ "colors": {
+  "narrator": "#ffffff",
+  "dadi": "#ffe7b0",
+  "chacha": "#c8e6c9",
+  "chachi": "#f0c8e8",
+  "ghost": "#ffb3a0"
+ },
+ "lines": [
+  {
+   "who": "narrator",
+   "text": "चौथी शाम। पूरा गाँव... अंधेरे में डूब चुका था।",
+   "cap": "Chauthi shaam. | Poora gaon... / andhere mein *doob chuka tha."
+  },
+  {
+   "who": "narrator",
+   "text": "मैंने बाहर झाँका। न चाचा का घर जल रहा था... न चाची का।",
+   "cap": "Maine baahar jhaanka. | Na Chacha ka ghar jal raha tha... / na *Chachi ka."
+  },
+  {
+   "who": "narrator",
+   "text": "मानो पूरे गाँव में... सिर्फ़ हमारा ही घर बचा हो।",
+   "cap": "Maano poore gaon mein... | sirf hamara ghar *bacha ho."
+  },
+  {
+   "who": "narrator",
+   "text": "आँधी इतनी तेज़ थी... कि मिट्टी की दीवारें काँपने लगीं।",
+   "cap": "Aandhi itni tez thi... | ki mitti ki deewarein *kaampne lagin."
+  },
+  {
+   "who": "narrator",
+   "text": "तीन सफ़ेद। तीन लाल। हम दोनों... लालटेन के पास बैठ गए।",
+   "cap": "Teen safed. Teen *laal. | Hum dono... laalten ke paas baithe."
+  },
+  {
+   "who": "dadi",
+   "text": "आज की रात... सबसे कठिन है। अगर लालटेन बुझ जाए... तो अपनी आँखें बंद रखना।",
+   "cap": "Aaj ki raat... sabse kathin hai. | Laalten bujh jaaye... / to *aankhein band rakhna."
+  },
+  {
+   "who": "narrator",
+   "text": "रात बारह बजे... छत पर किसी के चलने की धमक हुई।",
+   "cap": "Raat baarah baje... | chhat par kisi ke / *chalne ki dhamak hui."
+  },
+  {
+   "who": "narrator",
+   "text": "फिर दरवाज़े से... चाची की आवाज़ आई। रोती हुई।",
+   "cap": "Phir darwaaze se... | Chachi ki aawaz aayi. / *Roti hui."
+  },
+  {
+   "who": "chachi",
+   "text": "दादी... दरवाज़ा खोल दो... वो मुझे खा जाएगा।",
+   "cap": "Dadi... darwaaza khol do... | woh mujhe *khaa jayega."
+  },
+  {
+   "who": "narrator",
+   "text": "पर अगले ही पल... दूसरी तरफ़ से चाचा भी चिल्लाए। दोनों... एक साथ।",
+   "cap": "Agle hi pal... Chacha bhi chillaye. | Dono... / *ek saath."
+  },
+  {
+   "who": "narrator",
+   "text": "मैंने दादी का हाथ पकड़ा। उनका हाथ... बिल्कुल ठंडा था।",
+   "cap": "Maine Dadi ka haath pakda. | Unka haath... / bilkul *thanda tha."
+  },
+  {
+   "who": "narrator",
+   "text": "तभी... एक ज़ोरदार झोंके से... लालटेन बुझ गई। पूरा घर... घोर अँधेरा।",
+   "cap": "Tabhi ek jhonke se... | *laalten bujh gayi. / Poora ghar ghor andhera."
+  },
+  {
+   "who": "narrator",
+   "text": "मैंने माचिस जलाई। काँपते हाथ... एक... दो... तीसरी तीली जली।",
+   "cap": "Maine maachis jalayi. | Kaampte haath... / *teesri teeli jali."
+  },
+  {
+   "who": "narrator",
+   "text": "और मेरी साँस... वहीं रुक गई।",
+   "cap": "Aur meri saans... | wahin *ruk gayi."
+  },
+  {
+   "who": "narrator",
+   "text": "कमरे में... एक नहीं... दो दादियाँ बैठी थीं।",
+   "cap": "Kamre mein... ek nahi... | *do Dadiyan baithi thin."
+  },
+  {
+   "who": "narrator",
+   "text": "बिल्कुल एक जैसे कपड़े। एक जैसा चेहरा। एक जैसी झुर्रियाँ।",
+   "cap": "Bilkul ek jaise kapde. | Ek jaisa *chehra. / Ek jaisi jhurriyan."
+  },
+  {
+   "who": "dadi",
+   "text": "बेटा! वो छलावा है! मेरे पास आ... मैं असली हूँ!",
+   "cap": "Beta! Woh chhalawa hai! | Mere paas aa... / main *asli hoon!"
+  },
+  {
+   "who": "ghost",
+   "text": "नहीं रोहन! वो झूठ बोल रही है! मैं तेरी दादी हूँ!",
+   "cap": "Nahi Rohan! Woh jhooth bol rahi hai! | Main teri *Dadi hoon!"
+  },
+  {
+   "who": "narrator",
+   "text": "तीली बुझने वाली थी। मुझे... एक पल में पहचानना था।",
+   "cap": "Teeli bujhne wali thi. | Mujhe... ek pal mein *pehchanna tha."
+  },
+  {
+   "who": "narrator",
+   "text": "मैंने पूछा... दादी, कल रात चारपाई के नीचे... कितने लाल कंकर थे?",
+   "cap": "Maine poochha... Dadi, kal raat... | kitne *laal kankar the?"
+  },
+  {
+   "who": "dadi",
+   "text": "तीन! तीन लाल... तीन सफ़ेद!",
+   "cap": "Teen! Teen laal... | *teen safed!"
+  },
+  {
+   "who": "ghost",
+   "text": "नहीं... दो लाल... चार सफ़ेद!",
+   "cap": "Nahi... do laal... | *chaar safed!"
+  },
+  {
+   "who": "narrator",
+   "text": "मैंने बाईं तरफ़ वाली दादी का हाथ थामा। दाईं वाली... चिल्लाकर अँधेरे में गायब हो गई।",
+   "cap": "Maine baayin wali ka haath thaama. | Daayin wali... / andhere mein *gayab ho gayi."
+  },
+  {
+   "who": "narrator",
+   "text": "माचिस बुझ गई। सुबह तक... मैं दादी को पकड़े बैठा रहा।",
+   "cap": "Maachis bujh gayi. | Subah tak... / main Dadi ko *pakde raha."
+  },
+  {
+   "who": "narrator",
+   "text": "सूरज निकला। मैं... तुरंत चारपाई के नीचे झुका।",
+   "cap": "Sooraj nikla. | Main... turant charpai ke neeche *jhuka."
+  },
+  {
+   "who": "narrator",
+   "text": "एक सफ़ेद। चार लाल। और... एक जगह बिल्कुल खाली थी।",
+   "cap": "Ek safed. Chaar laal. | Aur ek jagah... / bilkul *khaali thi."
+  },
+  {
+   "who": "narrator",
+   "text": "सिर्फ़ पाँच पत्थर बचे थे। छठा कंकर... गायब हो चुका था।",
+   "cap": "Sirf paanch patthar bache the. | Chhatha kankar... / *gayab ho chuka tha."
+  },
+  {
+   "who": "narrator",
+   "text": "और दादी का दूसरा नियम याद आया... गायब हो... तो अँधेरे में अपना नाम मत लेना।",
+   "cap": "Doosra niyam yaad aaya... | gayab ho... to andhere mein / apna *naam mat lena."
+  }
+ ],
+ "tension": [
+  [
+   0,
+   0.45
+  ],
+  [
+   45,
+   0.55
+  ],
+  [
+   90,
+   0.72
+  ],
+  [
+   135,
+   0.85
+  ],
+  [
+   170,
+   0.95
+  ],
+  [
+   220,
+   1.0
+  ]
+ ]
+}
