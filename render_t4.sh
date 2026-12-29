@@ -22,22 +22,40 @@ for arg in "$@"; do
   esac
 done
 
-[ -f .gpu_mode ] && source .gpu_mode || GPU_MODE="${GPU_MODE:-auto}"
+# Respect caller-supplied GPU_MODE before falling back to saved .gpu_mode
+if [ -z "${GPU_MODE:-}" ] && [ -f .gpu_mode ]; then
+  source .gpu_mode
+fi
+GPU_MODE="${GPU_MODE:-auto}"
 export GPU_MODE
 export WORKERS="${WORKERS:-$([ "$GPU_MODE" = "swiftshader" ] && echo 1 || echo 2)}"
 export FORCE="$FORCE_FLAG"
 
 mkdir -p out
 
+is_valid_chapter_mp4() {
+  local f="$1"
+  [ -s "$f" ] || return 1
+  local v a d
+  v="$(ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=p=0 "$f" 2>/dev/null || true)"
+  a="$(ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of csv=p=0 "$f" 2>/dev/null || true)"
+  d="$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f" 2>/dev/null || true)"
+  [ "$v" = "1920,1080" ] && [ -n "$a" ] && [ -n "$d" ] && awk "BEGIN{exit !($d > 1)}"
+}
+
 render_chapter() {
   local ch="$1"
   local dir="chapters/$ch"
   local final_ch="out/${ch}.mp4"
+  local sidecar="out/${ch}.silent"
   local voice="$dir/audio/voice.mp3"
 
-  if [ "$FORCE_FLAG" -eq 0 ] && [ -s "$final_ch" ]; then
-    echo "=== [$ch] already complete at $final_ch (skipping; pass --force to re-render) ==="
-    return 0
+  if [ "$FORCE_FLAG" -eq 0 ] && is_valid_chapter_mp4 "$final_ch"; then
+    if [ "$SILENT" -eq 1 ] || [ ! -f "$sidecar" ]; then
+      echo "=== [$ch] already complete at $final_ch (skipping; pass --force to re-render) ==="
+      return 0
+    fi
+    echo "=== [$ch] cached file was a silent preview; re-muxing with real voice ==="
   fi
 
   if [ "$SILENT" -eq 0 ] && [ ! -f "$voice" ]; then
@@ -68,22 +86,37 @@ render_chapter() {
 
   echo "=== [$ch] 4/4 Muxing $final_ch ==="
   local tmp="out/${ch}.part.mp4"
+  local range_in
+  range_in="$(ffprobe -v error -select_streams v:0 -show_entries stream=color_range -of csv=p=0 "$dir/renders/video.mp4" 2>/dev/null || echo unknown)"
+  local vf="format=yuv420p"
+  if [ "$range_in" = "pc" ]; then
+    vf="scale=in_range=full:out_range=tv:in_color_matrix=bt709:out_color_matrix=bt709,format=yuv420p"
+  fi
   ffmpeg -v error -y -i "$dir/renders/video.mp4" -i "$dir/data/mix.wav" \
     -map 0:v -map 1:a \
-    -vf "scale=in_range=full:out_range=tv:in_color_matrix=bt709:out_color_matrix=bt709,format=yuv420p" \
+    -vf "$vf" \
     -c:v libx264 -preset veryfast -crf 19 -maxrate 12M -bufsize 24M \
     -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 \
     -c:a aac -b:a 192k -movflags +faststart -shortest "$tmp"
   mv -f "$tmp" "$final_ch"
+  if [ "$SILENT" -eq 1 ]; then touch "$sidecar"; else rm -f "$sidecar"; fi
   ffprobe -v error -show_entries format=duration,size -of compact "$final_ch"
 }
 
 if [ "$TARGET" = "all" ]; then
+  if [ "$SILENT" -eq 0 ]; then
+    for ch in ch1 ch2 ch3 ch4 ch5; do
+      if [ ! -f "chapters/$ch/audio/voice.mp3" ]; then
+        echo "ERROR: Missing ElevenLabs voiceover file: chapters/$ch/audio/voice.mp3"
+        exit 2
+      fi
+    done
+  fi
   for ch in ch1 ch2 ch3 ch4 ch5; do
     render_chapter "$ch"
   done
   echo "=== Generating YouTube Thumbnail ==="
-  node thumbnail.mjs || true
+  node thumbnail.mjs
   echo "=== Concatenating Full 15-Minute Master MP4 ==="
   LIST="out/concat_list.txt"
   : > "$LIST"

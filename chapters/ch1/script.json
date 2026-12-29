@@ -23,63 +23,63 @@
   },
   {
    "who": "narrator",
-   "text": "मेरा नाम रोहन है। तीन साल बाद... मैं गाँव लौटा।",
-   "cap": "Mera naam Rohan hai. | Teen saal baad... / main *gaon lauta."
+   "text": "मेरा नाम रोहन है। शहर से... तीन साल बाद... मैं अपने पुराने गाँव लौटा था।",
+   "cap": "Mera naam Rohan hai. | Shahar se teen saal baad... | main *gaon lauta tha."
   },
   {
    "who": "narrator",
-   "text": "शाम ढल चुकी थी। गलियों में... अजीब सा सन्नाटा था।",
-   "cap": "Shaam dhal chuki thi. | Galiyon mein... / ajeeb sa *sannata tha."
+   "text": "शाम ढल चुकी थी। सूनी गलियों में... धुएँ और मिट्टी का अजीब सा सन्नाटा था।",
+   "cap": "Shaam dhal chuki thi. | Sooni galiyon mein... | ajeeb sa *sannata tha."
   },
   {
    "who": "narrator",
-   "text": "घर के दरवाज़े पर... कोई भी नहीं था।",
-   "cap": "Ghar ke darwaaze par... | *koi bhi nahi tha."
+   "text": "घर के पुराने लकड़ी के दरवाज़े पर... कोई दिया या आहट नहीं थी।",
+   "cap": "Ghar ke puraane darwaaze par... | koi diya ya *aahat nahi thi."
   },
   {
    "who": "narrator",
    "text": "मैंने ज़ोर से दस्तक दी। और आवाज़ लगाई... दादी, मैं रोहन हूँ!",
-   "cap": "Maine zor se dastak di. | Aur aawaz lagayi... / Dadi, main *Rohan hoon!"
+   "cap": "Maine zor se dastak di. | Aur aawaz lagayi... | Dadi, main *Rohan hoon!"
   },
   {
    "who": "narrator",
-   "text": "बस तभी... आँगन की लालटेन... एक बार काँपकर बुझ गई।",
-   "cap": "Bas tabhi... | aangan ki laalten... / ek baar *bujh gayi."
+   "text": "बस तभी... आँगन की पीली लालटेन... एक बार काँपकर बुझ गई।",
+   "cap": "Bas tabhi... | aangan ki peeli laalten... | ek baar *bujh gayi."
   },
   {
    "who": "narrator",
-   "text": "दरवाज़ा धीरे से खुला। दादी खड़ी थी। चेहरे पर... हल्की सी मुस्कान।",
-   "cap": "Darwaaza dheere se khula. | Dadi khadi thi. / Chehre par... halki *muskaan."
+   "text": "दरवाज़ा धीरे से खुला। दादी खड़ी थी। चेहरे पर... हल्की और ठंडी सी मुस्कान।",
+   "cap": "Darwaaza dheere se khula. | Dadi khadi thi. | Chehre par... *thandi muskaan."
   },
   {
    "who": "dadi",
-   "text": "आ गया बेटा? तुझे ही... सबसे ज़्यादा इंतज़ार था।",
-   "cap": "Aa gaya beta? | Tujhe hi... / sabse zyada *intezaar tha."
+   "text": "आ गया बेटा? तुझे ही... इस घर को सबसे ज़्यादा इंतज़ार था।",
+   "cap": "Aa gaya beta? | Tujhe hi... is ghar ko | sabse zyada *intezaar tha."
   },
   {
    "who": "narrator",
-   "text": "अंदर मिट्टी की खुशबू थी। पर हर खिड़की... कीलों से बंद थी।",
-   "cap": "Andar mitti ki khushboo thi. | Par har khidki... / keelon se *band thi."
+   "text": "अंदर सीलन और मिट्टी की खुशबू थी। पर हर खिड़की... बड़ी कीलों से बंद थी।",
+   "cap": "Andar seelan aur mitti ki khushboo. | Par har khidki... | keelon se *band thi."
   },
   {
    "who": "narrator",
-   "text": "रात के ग्यारह बजे... दादी अपनी चारपाई के नीचे झुकी।",
-   "cap": "Raat ke gyarah baje... | Dadi apni charpai / ke neeche *jhuki."
+   "text": "रात के ग्यारह बजे... दादी बिना बोले... अपनी चारपाई के नीचे झुकी।",
+   "cap": "Raat ke gyarah baje... | Dadi bina bole... | charpai ke neeche *jhuki."
   },
   {
    "who": "narrator",
-   "text": "उनके काँपते हाथों में... छह चिकने सफ़ेद पत्थर थे।",
+   "text": "उनके काँपते, झुर्रीदार हाथों में... छह चिकने सफ़ेद पत्थर थे।",
    "cap": "Unke kaampte haathon mein... | chhe chikne *safed patthar the."
   },
   {
    "who": "narrator",
-   "text": "उन्होंने एक कतार में... छहों कंकर सजा दिए। एक... दो... तीन... चार... पाँच... छह।",
-   "cap": "Unhone ek kataar mein... | chhehon *kankar saja diye. | Ek, do, teen, / chaar, paanch, chhe."
+   "text": "उन्होंने एक सीधी कतार में... छहों कंकर सजा दिए। एक... दो... तीन... चार... पाँच... छह।",
+   "cap": "Unhone seedhi kataar mein... | chhehon *kankar saja diye. | Ek, do, teen, chaar, paanch, chhe."
   },
   {
    "who": "dadi",
-   "text": "ध्यान से सुन। हर सुबह... इन्हें गिनना।",
-   "cap": "Dhyaan se sun. | Har subah... / inhein *ginna."
+   "text": "ध्यान से सुन रोहन। हर सुबह उठकर... इन्हें जरूर गिनना।",
+   "cap": "Dhyaan se sun Rohan. | Har subah uthkar... | inhein zaroor *ginna."
   },
   {
    "who": "dadi",
@@ -93,13 +93,13 @@
   },
   {
    "who": "narrator",
-   "text": "मुझे लगा... ये दादी का पुराना वहम है। मैं मुस्कुरा कर सो गया।",
+   "text": "मुझे लगा... ये दादी का पुराना वहम है। मैं हल्के से मुस्कुरा कर सो गया।",
    "cap": "Mujhe laga... | yeh Dadi ka *purana waham hai. | Main muskura kar so gaya."
   },
   {
    "who": "narrator",
-   "text": "पर आधी रात... आँख खुल गई। बाहर पीपल के पत्ते... बिना हवा के बज रहे थे।",
-   "cap": "Par aadhi raat... | aankh khul gayi. / Baahar peepal ke patte... *baj rahe the."
+   "text": "पर आधी रात... अचानक आँख खुल गई। बाहर पीपल के पत्ते... बिना हवा के बज रहे थे।",
+   "cap": "Par aadhi raat... | aankh khul gayi. | Peepal ke patte... *baj rahe the."
   },
   {
    "who": "narrator",
@@ -108,48 +108,48 @@
   },
   {
    "who": "narrator",
-   "text": "मैंने झाँक कर देखा। अँधेरे में... एक हाथ उन पत्थरों के पास था।",
-   "cap": "Maine jhaank kar dekha. | Andhere mein... / ek *haath pattharon ke paas tha."
+   "text": "मैंने साँस रोककर नीचे झाँका। घुप अँधेरे में... एक हाथ उन पत्थरों के पास था।",
+   "cap": "Maine saans rokkar neeche jhaanka. | Ghup andhere mein... | ek *haath pattharon ke paas."
   },
   {
    "who": "narrator",
-   "text": "पतली... मटमैली... उँगलियाँ। जो तुरंत... पीछे खींच ली गईं।",
-   "cap": "Patli... matmaili... *ungliyan. | Jo turant... / peeche kheench li gayin."
+   "text": "पतली... मटमैली... लंबी उँगलियाँ। जो एक पल में... पीछे खींच ली गईं।",
+   "cap": "Patli... matmaili... *ungliyan. | Jo ek pal mein... | peeche kheench li gayin."
   },
   {
    "who": "narrator",
-   "text": "सुबह हुई। सूरज की रोशनी... आँगन में उतरी।",
-   "cap": "Subah hui. | Sooraj ki roshni... / aangan mein *utri."
+   "text": "सुबह हुई। सूरज की फीकी रोशनी... आँगन की कच्ची दीवार पर उतरी।",
+   "cap": "Subah hui. | Sooraj ki feeki roshni... | aangan ki deewar par *utri."
   },
   {
    "who": "narrator",
-   "text": "दादी रसोई में नहीं थी। मैंने तुरंत... चारपाई के नीचे देखा।",
-   "cap": "Dadi rasoi mein nahi thi. | Maine turant... / charpai ke neeche *dekha."
+   "text": "दादी रसोई में नहीं थी। मैंने डरते हुए तुरंत... चारपाई के नीचे देखा।",
+   "cap": "Dadi rasoi mein nahi thi. | Maine darte hue... | charpai ke neeche *dekha."
   },
   {
    "who": "narrator",
-   "text": "एक... दो... तीन... चार... पाँच... छह। पत्थर... छहों मौजूद थे।",
+   "text": "एक... दो... तीन... चार... पाँच... छह। पत्थर... छहों वहाँ मौजूद थे।",
    "cap": "Ek, do, teen, chaar, paanch, chhe. | Patthar... chhehon *maujood the."
   },
   {
    "who": "narrator",
-   "text": "पर कोने वाला... छठा कंकर... सफ़ेद नहीं था।",
-   "cap": "Par kone wala... | chhatha kankar... / *safed nahi tha."
+   "text": "पर कोने वाला... छठा कंकर... अब सफ़ेद नहीं था।",
+   "cap": "Par kone wala... | chhatha kankar... | ab *safed nahi tha."
   },
   {
    "who": "narrator",
-   "text": "उस पर... हल्का सा... ताज़ा लाल दाग़ था।",
-   "cap": "Us par... halka sa... | taaza *laal daag tha."
+   "text": "उस पर... हल्का सा... गीला और ताज़ा लाल दाग़ था।",
+   "cap": "Us par... halka sa... | geela aur taaza *laal daag."
   },
   {
    "who": "narrator",
-   "text": "हाथ लगाते ही... वो बर्फ़ जैसा ठंडा था। और बाहर... किसी ने दरवाज़ा खटखटाया।",
-   "cap": "Haath lagate hi... | woh barf jaisa *thanda tha. | Aur baahar... dastak hui."
+   "text": "उसे छूते ही... वो बर्फ़ जैसा ठंडा था। और बाहर... किसी ने दरवाज़ा खटखटाया।",
+   "cap": "Use chhoote hi... | woh barf jaisa *thanda tha. | Aur baahar... dastak hui."
   },
   {
    "who": "narrator",
-   "text": "पाँच सफ़ेद। एक लाल। पहला दिन... शुरू हो चुका था।",
-   "cap": "Paanch safed. Ek *laal. | Pehla din... / shuru ho chuka tha."
+   "text": "पाँच सफ़ेद। एक लाल। पहला दिन... अब शुरू हो चुका था।",
+   "cap": "Paanch safed. Ek *laal. | Pehla din... | ab shuru ho chuka tha."
   }
  ],
  "tension": [

@@ -23,108 +23,108 @@
   },
   {
    "who": "narrator",
-   "text": "मैंने चाची को अंदर नहीं आने दिया। वो रोते हुए... वहीं से चली गईं।",
-   "cap": "Maine Chachi ko andar nahi aane diya. | Woh rote hue... / wahan se *chali gayin."
+   "text": "मैंने काँपते हुए चाची को अंदर नहीं आने दिया। वो रोते हुए... वहीं से चली गईं।",
+   "cap": "Maine Chachi ko andar nahi aane diya. | Woh rote hue... | wahan se *chali gayin."
   },
   {
    "who": "narrator",
-   "text": "तभी मैंने दादी की पुरानी अलमारी में... एक पीली डायरी देखी।",
-   "cap": "Tabhi maine Dadi ki almaari mein... | ek peeli *diary dekhi."
+   "text": "तभी दोपहर में मैंने दादी की पुरानी अलमारी में... एक पीली डायरी देखी।",
+   "cap": "Tabhi dopahar mein almaari mein... | mujhe ek peeli *diary mili."
   },
   {
    "who": "narrator",
-   "text": "पहले पन्ने पर... लाल स्याही से लिखा था... छह कंकर।",
-   "cap": "Pehle panne par... | laal syahi se likha tha... / *chhe kankar."
+   "text": "पहले फटे पन्ने पर... लाल स्याही से लिखा था... छह कंकर।",
+   "cap": "Pehle phate panne par... | laal syahi se likha tha... | *chhe kankar."
   },
   {
    "who": "narrator",
-   "text": "नीचे नाम थे। दादा... बुआ... ताऊ... माँ... पापा।",
-   "cap": "Neeche naam the. | Dada... Bua... Tau... / Maa... *Papa."
+   "text": "नीचे परिवार के नाम थे। दादा... बुआ... ताऊ... माँ... पापा।",
+   "cap": "Neeche parivaar ke naam the. | Dada... Bua... Tau... | Maa... *Papa."
   },
   {
    "who": "narrator",
-   "text": "सबके आगे... मरने के साल लिखे थे। और आखिरी लाइन पर... सिर्फ़ छह बिंदु।",
-   "cap": "Sabke aage... saal likhe the. | Aur aakhiri line par... / sirf *chhe bindu."
+   "text": "सबके नाम के आगे... मरने के साल लिखे थे। और आखिरी लाइन पर... सिर्फ़ छह बिंदु।",
+   "cap": "Sabke aage... saal likhe the. | Aur aakhiri line par... | sirf *chhe bindu."
   },
   {
    "who": "narrator",
-   "text": "मेरा दिल तेज़ धड़कने लगा। मैंने दादी से... सीधा पूछा।",
-   "cap": "Mera dil tez dhadakne laga. | Maine Dadi se... / seedha *poochha."
+   "text": "मेरा दिल तेज़ धड़कने लगा। मैंने दादी के सामने खड़े होकर... सीधा पूछा।",
+   "cap": "Mera dil tez dhadakne laga. | Maine Dadi se... | seedha *poochha."
   },
   {
    "who": "narrator",
-   "text": "दादी... ये पाँचों तो बीमारी से मरे थे ना? ये डायरी क्या है?",
-   "cap": "Dadi... yeh paanchon beemari se mare the na? | Yeh *diary kya hai?"
+   "text": "दादी... ये पाँचों तो पुरानी बीमारी से मरे थे ना? फिर ये डायरी क्या है?",
+   "cap": "Dadi... yeh paanchon beemari se mare na? | Phir yeh *diary kya hai?"
   },
   {
    "who": "narrator",
-   "text": "दादी की आँखें... एकदम सूख गईं। उन्होंने डायरी... मुझसे छीन ली।",
-   "cap": "Dadi ki aankhein... sookh gayin. | Unhone diary... / mujhse *chheen li."
+   "text": "दादी की आँखें... एकदम सूख गईं। उन्होंने झटके से डायरी... मुझसे छीन ली।",
+   "cap": "Dadi ki aankhein... sookh gayin. | Unhone jhatke se diary... | mujhse *chheen li."
   },
   {
    "who": "dadi",
-   "text": "गाँव के बाहर... जो पुराना पीपल है ना। वो पेड़ नहीं... छलावा है।",
-   "cap": "Gaon ke baahar... jo purana *peepal hai na. | Woh ped nahi... / *chhalawa hai."
+   "text": "गाँव के बाहर... जो पुराना पीपल है ना। वो सिर्फ़ पेड़ नहीं... छलावा है।",
+   "cap": "Gaon ke baahar... purana *peepal hai na. | Woh sirf ped nahi... | *chhalawa hai."
   },
   {
    "who": "dadi",
-   "text": "वो घर का हर चेहरा पहन लेता है। जिसे बुलाओ... वही अंदर आता है।",
-   "cap": "Woh ghar ka har *chehra pehen leta hai. | Jise bulao... / wahi andar aata hai."
+   "text": "वो घर के हर इंसान का चेहरा पहन लेता है। जिसे बुलाओ... वही अंदर आता है।",
+   "cap": "Woh ghar ka har *chehra pehen leta. | Jise bulao... | wahi andar aata hai."
   },
   {
    "who": "narrator",
-   "text": "मैं रुका नहीं। रात होते ही... मैंने लालटेन उठाई।",
-   "cap": "Main ruka nahi. | Raat hote hi... / maine *laalten uthayi."
+   "text": "मैं डरकर भी रुका नहीं। रात होते ही... मैंने चुपचाप लालटेन उठाई।",
+   "cap": "Main darkar bhi ruka nahi. | Raat hote hi... | chupchaap *laalten uthayi."
   },
   {
    "who": "narrator",
-   "text": "मैं गाँव के किनारे... उस पुराने पीपल की ओर निकल पड़ा।",
-   "cap": "Main gaon ke kinaare... | us purane *peepal ki or chal pada."
+   "text": "मैं गाँव के सूने किनारे... उस पुराने पीपल की ओर निकल पड़ा।",
+   "cap": "Main gaon ke soone kinaare... | us purane *peepal ki or chal pada."
   },
   {
    "who": "narrator",
-   "text": "हवा बंद थी। झींगुरों की आवाज़... अचानक थम गई।",
-   "cap": "Hawa band thi. | Jheenguron ki aawaz... / achanak *tham gayi."
+   "text": "हवा बिल्कुल बंद थी। खेतों के झींगुरों की आवाज़... अचानक थम गई।",
+   "cap": "Hawa bilkul band thi. | Jheenguron ki aawaz... | achanak *tham gayi."
   },
   {
    "who": "narrator",
-   "text": "पेड़ के नीचे... एक लाल चुनरी... मिट्टी में दबी मिली।",
-   "cap": "Ped ke neeche... | ek laal chunri... / mitti mein *dabi mili."
+   "text": "पेड़ की जड़ों के नीचे... एक भीगी लाल चुनरी... मिट्टी में दबी मिली।",
+   "cap": "Ped ki jadon ke neeche... | bheegi laal chunri... | mitti mein *dabi mili."
   },
   {
    "who": "narrator",
-   "text": "तभी पीछे... किसी ने साँस ली। ठंडी... बिल्कुल गीली साँस।",
-   "cap": "Tabhi peeche... kisi ne *saans li. | Thandi... / bilkul geeli saans."
+   "text": "तभी मेरे ठीक पीछे... किसी ने साँस ली। ठंडी... बिल्कुल गीली साँस।",
+   "cap": "Tabhi mere theek peeche... | kisi ne *saans li. | Thandi... geeli saans."
   },
   {
    "who": "chachi",
-   "text": "रोहन... इतनी रात को... यहाँ क्या ढूँढ़ रहा है?",
-   "cap": "Rohan... itni raat ko... | yahan kya *dhoondh raha hai?"
+   "text": "रोहन... इतनी काली रात को... यहाँ अकेला क्या ढूँढ़ रहा है?",
+   "cap": "Rohan... itni kaali raat ko... | yahan akela kya *dhoondh raha hai?"
   },
   {
    "who": "narrator",
-   "text": "चाची... पेड़ की ओट में खड़ी थीं। उनका सिर... अजीब तरह से टेढ़ा था।",
-   "cap": "Chachi... ped ki ot mein khadi thin. | Unka sir... / ajeeb tarah se *tedha tha."
+   "text": "चाची... पेड़ की मोटी ओट में खड़ी थीं। उनका सिर... अजीब तरह से टेढ़ा था।",
+   "cap": "Chachi... ped ki ot mein khadi thin. | Unka sir... | ajeeb tarah *tedha tha."
   },
   {
    "who": "narrator",
-   "text": "मैंने लालटेन ऊपर उठाई। तभी आसमान में... बिजली चमकी।",
-   "cap": "Maine laalten upar uthayi. | Tabhi aasmaan mein... / *bijli chamki."
+   "text": "मैंने काँपते हाथ से लालटेन ऊपर उठाई। तभी आसमान में... बिजली चमकी।",
+   "cap": "Maine kaampte laalten upar uthayi. | Tabhi aasmaan mein... | *bijli chamki."
   },
   {
    "who": "narrator",
    "text": "चाची की आँखें... पूरी पीली जल रही थीं। और मुँह... कानों तक फटा हुआ था।",
-   "cap": "Chachi ki aankhein... peeli jal rahi thin. | Aur munh... / kaanon tak *phata hua tha."
+   "cap": "Chachi ki aankhein... peeli jal rahi thin. | Aur munh... | kaanon tak *phata hua tha."
   },
   {
    "who": "narrator",
-   "text": "मैं उल्टे पाँव भागा। पीछे... पेड़ की टहनियाँ हँसने लगीं।",
-   "cap": "Main ulte paanv bhaaga. | Peeche... ped ki tahniyan / *hansne lagin."
+   "text": "मैं उल्टे पाँव जान बचाकर भागा। पीछे... पेड़ की टहनियाँ हँसने लगीं।",
+   "cap": "Main ulte paanv bhaaga. | Peeche... ped ki tahniyan | *hansne lagin."
   },
   {
    "who": "narrator",
-   "text": "घर पहुँच कर मैंने दरवाज़ा पीटा। दादी ने तुरंत अंदर खींचा।",
-   "cap": "Ghar pahunch kar darwaaza peeta. | Dadi ne turant / *andar kheencha."
+   "text": "घर पहुँच कर मैंने दरवाज़ा पीटा। दादी ने तुरंत मुझे अंदर खींच लिया।",
+   "cap": "Ghar pahunch kar darwaaza peeta. | Dadi ne turant... | mujhe *andar kheencha."
   },
   {
    "who": "narrator",
@@ -134,17 +134,17 @@
   {
    "who": "narrator",
    "text": "तीन सफ़ेद। और अब... तीन पूरे लाल।",
-   "cap": "Teen safed. | Aur ab... / *teen poore laal."
+   "cap": "Teen safed. | Aur ab... | *teen poore laal."
   },
   {
    "who": "narrator",
    "text": "आधा परिवार... फिर से निशान बन चुका था। और इस बार... चौथी रात सबसे भारी थी।",
-   "cap": "Aadha parivaar nishaan ban chuka tha. | Aur is baar... / *chauthi raat bhaari thi."
+   "cap": "Aadha parivaar nishaan ban chuka tha. | Aur is baar... | *chauthi raat bhaari thi."
   },
   {
    "who": "narrator",
    "text": "पर मुझे अभी भी नहीं पता था... असली खेल तो अब शुरू होने वाला था।",
-   "cap": "Par mujhe pata nahi tha... | asli khel to ab / *shuru hone wala tha."
+   "cap": "Par mujhe pata nahi tha... | asli khel to ab | *shuru hone wala tha."
   }
  ],
  "tension": [

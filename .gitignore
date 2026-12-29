@@ -1,6 +1,7 @@
 .superpowers/
 out/
 **/renders/
+**/review/
 **/data/voice.wav
 **/data/mix.wav
 **/audio/*.mp3

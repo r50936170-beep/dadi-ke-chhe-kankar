@@ -5,10 +5,17 @@ import { kankarSet, pebbleMat, oldDiary, brassPot } from './props.js';
 import { mudHouse, rasoi, aangan, stormyGali, peepalTree } from './sets.js';
 
 const T = K.T, PI = Math.PI, ez = K.ss;
+const isOutdoor = (set) => set === 'peepal' || set === 'aangan' || set === 'gali';
 
-export function closeUp(name, line, whoFn, { mood = 'warm', set = 'room', door = false, ajar = 0.45, cam = [0, 0.08, 9.6], cam2 = null, at = [0, -0.45, 0], at2 = null, fov = 32, talk = false, talkFrom = '', ghost = null, ghostPos = [2.6, 0.65, -3.5], dip = null, flash = false, shake = null, rain = false, below = null, sfx = [], titleCard = null, tag = null, blink = true } = {}) {
+export function closeUp(name, line, whoFn, { mood = 'warm', set = 'room', door = false, ajar = 0.45, cam = null, cam2 = null, at = null, at2 = null, fov = 32, talk = false, talkFrom = '', ghost = null, ghostPos = null, dip = null, flash = false, shake = null, rain = false, below = null, sfx = [], titleCard = null, tag = null, blink = true } = {}) {
+  const outdoor = isOutdoor(set);
+  const offY = outdoor ? 9.0 : 0;
+  const subjZ = outdoor ? -4.5 : 0;
+  const useCam = cam || (outdoor ? [0, offY + 0.08, 5.1] : [0, 0.08, 9.6]);
+  const useAt = at || (outdoor ? [0, offY - 0.45, subjZ] : [0, -0.45, 0]);
+  const useGhostPos = ghostPos || (outdoor ? [2.6, offY + 0.65, -8.0] : [2.6, 0.65, -3.5]);
   return {
-    name, line, cam, at, ...(cam2 ? { cam2 } : {}), ...(at2 ? { at2 } : {}), fov,
+    name, line, cam: useCam, at: useAt, ...(cam2 ? { cam2 } : {}), ...(at2 ? { at2 } : {}), fov,
     push: cam2 ? 0 : 0.1, capY: 935, ...(dip ? { dip } : {}), ...(flash ? { flash } : {}),
     ...(shake ? { shake } : {}), ...(titleCard ? { titleCard } : {}), ...(tag ? { tag } : {}),
     blink, talkFrom, sfx,
@@ -19,12 +26,15 @@ export function closeUp(name, line, whoFn, { mood = 'warm', set = 'room', door =
       }
       if (ghost && !dip) {
         const g = S.getObjectByName('chhaya');
-        if (g) g.position.x = ghostPos[0] - 0.18 * Math.sin(t * 1.4);
+        if (g) g.position.x = useGhostPos[0] - 0.18 * Math.sin(t * 1.4);
       }
     },
     build(S) {
       lit(S, mood, mood === 'dawn' ? 1.1 : 0.9);
-      if (below) neeche(S, below, 10, 0, 2.5);
+      if (below) {
+        const nl = neeche(S, below, 10, 0, outdoor ? subjZ + 2.5 : 2.5);
+        if (outdoor) nl.position.y = offY - 3.1;
+      }
       if (set === 'rasoi') rasoi(S, { noDoor: !door, ajar });
       else if (set === 'gali') stormyGali(S, { rainN: 240 });
       else if (set === 'peepal') peepalTree(S, { lamp: 50, rainN: 260 });
@@ -32,14 +42,12 @@ export function closeUp(name, line, whoFn, { mood = 'warm', set = 'room', door =
       else mudHouse(S, { noDoor: !door, ajar, lamp: mood === 'cold' ? 0 : 42, lx: -5.4, ly: 1.6 });
       if (rain && set === 'room') raat(S, -12, 260);
       if (ghost) {
-        const g = put(chhaya(0.5, ghost, { mouth: 0.45, open: 1.2 }, { name: 'g' }), ...ghostPos, -0.25, 0.96);
+        const g = put(chhaya(0.5, ghost, { mouth: 0.45, open: 1.2 }, { name: 'g' }), ...useGhostPos, -0.25, 0.96);
         g.visible = !dip;
         S.add(g);
       }
-      const offY = set === 'peepal' || set === 'aangan' || set === 'gali' ? 9.0 : 0;
-      if (set === 'peepal' || set === 'aangan' || set === 'gali') {
-        const p = put(whoFn({ talk }), ghost ? -0.9 : 0, offY, -4.5, ghost ? 0.12 : 0.04, 1.0);
-        S.add(p);
+      if (outdoor) {
+        S.add(put(whoFn({ talk }), ghost ? -0.9 : 0, offY, subjZ, ghost ? 0.12 : 0.04, 1.0));
       } else {
         S.add(put(whoFn({ talk }), ghost ? -0.85 : 0, -0.1, 0, ghost ? 0.14 : 0.06, 1.0));
       }
@@ -74,9 +82,13 @@ export function pebblesShot(name, line, { white = 6, red = 0, missing = 0, mood 
   };
 }
 
-export function wideSetShot(name, line, setKind, { actors = [], mood = 'night', lightning = [], dip = null, cam = [0, 6.4, 15.0], cam2 = [0, 5.8, 12.6], at = [0, 5.2, -9.0], fov = 46, titleCard = null, tag = null, sfx = [], rainN = 280 } = {}) {
+export function wideSetShot(name, line, setKind, { actors = [], mood = 'night', lightning = [], dip = null, cam = null, cam2 = null, at = null, fov = 46, titleCard = null, tag = null, sfx = [], rainN = 280 } = {}) {
+  const indoor = setKind === 'room' || setKind === 'rasoi';
+  const useCam = cam || (indoor ? [0, 1.2, 10.5] : [0, 6.4, 15.0]);
+  const useCam2 = cam2 || (indoor ? [0, 0.7, 9.2] : [0, 5.8, 12.6]);
+  const useAt = at || (indoor ? [0, -0.6, -3.5] : [0, 5.2, -9.0]);
   return {
-    name, line, cam, cam2, at, fov, fog: [20, 64], capY: 935,
+    name, line, cam: useCam, cam2: useCam2, at: useAt, fov, fog: [20, 64], capY: 935,
     ...(dip ? { dip } : {}), ...(titleCard ? { titleCard } : {}), ...(tag ? { tag } : {}), sfx,
     anim({ S, t }) {
       if (lightning.length) chamak(S, t, lightning);
@@ -94,7 +106,7 @@ export function wideSetShot(name, line, setKind, { actors = [], mood = 'night', 
       for (const a of actors) {
         const obj = a.ghost ? chhaya(0.5, a.fn, a.f || {}, { name: 'g' }) : a.fn(a.f || {}, a.o || {});
         if (a.ghost && lightning.length) obj.visible = false;
-        S.add(put(obj, a.x, a.y ?? (setKind === 'room' || setKind === 'rasoi' ? 0 : 9.0), a.z, a.ry ?? 0, a.s ?? 1));
+        S.add(put(obj, a.x, a.y ?? (indoor ? 0 : 9.0), a.z, a.ry ?? 0, a.s ?? 1));
       }
     }
   };

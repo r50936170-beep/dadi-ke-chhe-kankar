@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Setup & GPU verification script for Muse AI / Linux NVIDIA Tesla T4 GPU
+# Set ALLOW_SWIFTSHADER=1 to permit slow CPU fallback if no hardware GPU WebGL is present.
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "$0")" && pwd)"
@@ -39,9 +40,9 @@ python3 -m pip install --break-system-packages --quiet --disable-pip-version-che
 
 echo "=== 3. Probing Headless Chrome WebGL Backend (EGL -> Vulkan -> SwiftShader) ==="
 CHOSEN=""
-for gm in egl vulkan swiftshader; do
+for gm in egl vulkan; do
   echo "Trying GPU_MODE=$gm ..."
-  OUT="$(GPU_MODE=$gm node engine/capture.mjs probe 2>/dev/null || true)"
+  OUT="$(GPU_MODE=$gm node engine/capture.mjs probe 2>&1 || true)"
   echo "  -> ${OUT:-failed}"
   if [ -n "$OUT" ] && echo "$OUT" | grep -q '"isSoftware":false'; then
     CHOSEN="$gm"
@@ -51,19 +52,25 @@ done
 
 if [ -z "$CHOSEN" ]; then
   echo ""
-  echo "!!! WARNING: No hardware NVIDIA WebGL backend detected (only SwiftShader CPU)."
-  echo "If this is a compute-only container, ensure NVIDIA_DRIVER_CAPABILITIES includes 'graphics,compute,utility' and EGL/Vulkan ICDs are mounted."
-  echo "You can still run slowly with GPU_MODE=swiftshader WORKERS=1 bash render_t4.sh ch1"
-  echo "GPU_MODE=swiftshader" > .gpu_mode
-else
-  echo ""
-  echo "SUCCESS: Hardware GPU WebGL active -> GPU_MODE=$CHOSEN"
-  echo "GPU_MODE=$CHOSEN" > .gpu_mode
+  echo "ERROR: No hardware NVIDIA WebGL backend detected (EGL and Vulkan both failed or returned software rendering)."
+  echo "Check:"
+  echo "  1. Container exposes graphics libs: NVIDIA_DRIVER_CAPABILITIES=graphics,compute,utility"
+  echo "  2. EGL/Vulkan ICD JSONs mounted under /usr/share/glvnd/egl_vendor.d/ or /usr/share/vulkan/icd.d/"
+  echo "  3. Override manually if testing CPU-only: ALLOW_SWIFTSHADER=1 bash setup_t4.sh"
+  if [ "${ALLOW_SWIFTSHADER:-0}" != "1" ]; then
+    rm -f .gpu_mode
+    exit 1
+  fi
+  echo "WARNING: ALLOW_SWIFTSHADER=1 set — configuring slow CPU fallback (GPU_MODE=swiftshader)."
+  CHOSEN="swiftshader"
 fi
+
+echo "SUCCESS: Selected GPU_MODE=$CHOSEN"
+echo "GPU_MODE=$CHOSEN" > .gpu_mode
 
 echo "=== 4. Quick 1-Still Benchmark ==="
 T0=$(date +%s)
-GPU_MODE="${CHOSEN:-swiftshader}" PROJECT_DIR="preview" node engine/capture.mjs stills cast.js review/probe 1
+GPU_MODE="$CHOSEN" PROJECT_DIR="preview" node engine/capture.mjs stills cast.js review/probe 1
 T1=$(date +%s)
 echo "Initial frame + compile time: $((T1 - T0))s"
 echo "Setup complete! Next: place voice.mp3 in chapters/ch1..ch5/audio/ and run: bash render_t4.sh all"

@@ -109,7 +109,7 @@
   {
    "who": "narrator",
    "text": "अँधेरे में... दादी धीरे से मेरे कान के पास आईं।",
-   "cap": "Andhere mein... Dadi dheere se / mere *kaan ke paas aayin."
+   "cap": "Andhere mein... | Dadi dheere se / mere *kaan ke paas aayin."
   },
   {
    "who": "dadi",
@@ -153,8 +153,8 @@
   },
   {
    "who": "narrator",
-   "text": "दादी सोने से पहले... छह सफ़ेद कंकर रखती थी। ताकि सातवीं रात... मेरा नाम पूरा हो सके।",
-   "cap": "Dadi sone se pehle... chhe safed kankar rakhti thi. | Taaki saatvin raat... / mera *naam poora ho sake."
+   "text": "दादी सोने से पहले... छह सफ़ेद कंकर रखती थी। ताकि आख़िरी रात... मेरा नाम पूरा हो सके।",
+   "cap": "Dadi sone se pehle... chhe safed kankar rakhti thi. | Taaki aakhiri raat... / mera *naam poora ho sake."
   }
  ],
  "tension": [

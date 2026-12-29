@@ -82,13 +82,15 @@ async function page(modPath, dirRel = projRel, gm = GPU_MODE) {
   ], { stdio: ['ignore', 'ignore', 'pipe'] });
   live.push([ch, prof]);
   const port = await new Promise((r, j) => {
-    let b = '';
+    let b = '', settled = false;
+    const fail = (err) => { if (!settled) { settled = true; j(err); } };
+    ch.on('exit', (code, sig) => fail(new Error(`browser exited early (code=${code}, sig=${sig}): ${b.slice(-400)}`)));
     ch.stderr.on('data', (d) => {
       b += d;
       const k = b.match(/127\.0\.0\.1:(\d+)\/devtools/);
-      if (k) r(k[1]);
+      if (k && !settled) { settled = true; r(k[1]); }
     });
-    setTimeout(() => j(new Error('browser did not start')), 25000);
+    setTimeout(() => fail(new Error(`browser did not start within 25s: ${b.slice(-400)}`)), 25000);
   });
   let pg;
   for (let i = 0; i < 100 && !pg; i++) {
@@ -228,15 +230,28 @@ try {
         const i = Q.shift(), s = info.shots[i], f = path.join(dir, nn(i) + '.mp4');
         const a = Math.round(s.t0 * 30), b = Math.round(s.t1 * 30);
         const raw = path.join(dir, nn(i) + '.h264');
-        const ok = !process.env.SAFE && (await P.ev(`encodeShot(${i},${a},${b},'/${nn(i)}.h264')`));
+        let ok = false;
+        if (!process.env.SAFE) {
+          try {
+            ok = Boolean(await P.ev(`encodeShot(${i},${a},${b},'/${nn(i)}.h264')`));
+          } catch (err) {
+            console.warn(`WebCodecs encode failed for shot ${i + 1}, falling back to SAFE pipe: ${err.message}`);
+            fs.rmSync(raw, { force: true });
+            ok = false;
+          }
+        }
+        if (ok) {
+          const r = spawnSync('ffmpeg', ['-v', 'error', '-y', '-f', 'h264', '-r', '30', '-i', raw, '-c', 'copy', '-video_track_timescale', '15360', f + '.part.mp4'], { stdio: 'inherit' });
+          fs.rmSync(raw, { force: true });
+          if (r.status) {
+            console.warn(`ffmpeg remux failed for shot ${i + 1}, falling back to SAFE pipe`);
+            ok = false;
+          }
+        }
         if (!ok) {
           const ff = encPipe(f + '.part.mp4');
           await pipeFrames(P, i, a, b, ff);
           await finPipe(ff);
-        } else {
-          const r = spawnSync('ffmpeg', ['-v', 'error', '-y', '-f', 'h264', '-r', '30', '-i', raw, '-c', 'copy', '-video_track_timescale', '15360', f + '.part.mp4'], { stdio: 'inherit' });
-          if (r.status) throw new Error('ffmpeg remux failed');
-          fs.unlinkSync(raw);
         }
         fs.renameSync(f + '.part.mp4', f);
         dn += len(i);
